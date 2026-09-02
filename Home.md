@@ -1,6 +1,6 @@
-# Features
-
 Mastofoto turns a Mastodon list — or your Home timeline — into a clean, photo-only feed. This page walks through everything the app does, from logging in to the small details that make browsing photos more pleasant.
+
+# Features  
 
 ## Signing in
 
